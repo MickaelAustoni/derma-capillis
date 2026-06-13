@@ -1,0 +1,57 @@
+# === Secrets & config locale ===
+wp-config.php
+wp-config-local.php
+.env
+.env.*
+*.local
+
+# === Core WordPress (géré par WP, à ne pas versionner) ===
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/license.txt
+/readme.html
+# Exception : on garde index.php à la racine si besoin
+!index.php
+
+# === Contenu généré / lourd ===
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/wflogs/
+wp-content/backup*/
+wp-content/blogs.dir/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/object-cache.php
+wp-content/debug.log
+
+# === Plugins/thèmes tiers (décommente si tu ne veux suivre que TON code) ===
+# wp-content/plugins/
+# wp-content/themes/
+
+# === Dépendances ===
+node_modules/
+vendor/
+
+# === Build / assets compilés (selon ton thème) ===
+# wp-content/themes/*/dist/
+# wp-content/themes/*/node_modules/
+
+# === IDE / OS ===
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# === Sauvegardes / dumps ===
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.zip
+*.bak
