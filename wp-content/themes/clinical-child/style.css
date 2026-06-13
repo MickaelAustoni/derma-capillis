@@ -1,0 +1,118 @@
+/*
+Theme Name: Derma Capillis
+Theme URI: hhttps://derma-capillis.com
+Description: Derma Capillis theme.
+Author: Mickaël Austoni
+Author URI: https://www.linkedin.com/in/mickaelaustoni/
+Template: clinical
+Version: 1.0
+License: MIT
+Text Domain: clinical-child
+*/
+
+/* Menu */
+.main-menu ul li a {
+	letter-spacing: 0 !important;
+}
+
+/* Google map */
+.google-map, .google-map div {
+	height: 100%;
+}
+
+/* Prices page */
+.page-id-1700 .nicdark_bg_white {
+	background: none;
+}
+
+/* Booking amelia */
+.amelia-v2-booking .am-fs-sb__step-heading, 
+.amelia-v2-booking .am-fs-sb__step-selection {
+	color: #fff;
+}
+
+.amelia-v2-booking .fc .fc-day-other .fc-daygrid-day-top {
+	opacity: 1;
+}
+
+#rev_slider_9_1_forcefullwidth {
+	margin-top: -25px !important;
+}
+
+em, p em {
+	font-style: normal;
+}
+
+/* Shop */
+.shop-wrapper a h3,
+.shop-wrapper a h5 {
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.shop-wrapper a img {
+	height: 369px;
+	object-fit: cover;
+}
+
+.woocommerce ul.products li.product a h2.woocommerce-loop-product__title {
+	min-height: 66px;
+}
+
+.woocommerce-checkout.checkout .woocommerce-checkout-payment li.wc_payment_method label {
+	text-transform: none;
+}
+
+
+#add_payment_method #payment div.payment_box, .woocommerce-cart #payment div.payment_box, .woocommerce-checkout #payment div.payment_box.payment_method_ppcp,
+#add_payment_method #payment div.payment_box, .woocommerce-cart #payment div.payment_box, .woocommerce-checkout #payment div.payment_box.payment_method_stripe_klarna,
+#add_payment_method #payment div.payment_box::before, .woocommerce-cart #payment div.payment_box::before, .woocommerce-checkout #payment div.payment_box::before,
+.woocommerce-form__label.woocommerce-form__label-for-checkbox {
+	display: none !important;
+}
+
+#wc-stripe-card-element.payment-type {
+	padding: 10px 5px 10px 10px !important;
+	background-color: white !important;
+}
+
+.gpay-button-container,
+.wc-ppcp-checkout-container {
+	display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.gpay-card-info-container,
+.wc-ppcp-checkout-container .paypal-buttons {
+	max-width: 250px;
+	min-width: 150px;
+}
+
+.product-template-default.single-product #nd_options_header_6 {
+	background-color: #0e3055;
+	padding-bottom: 20px;
+}
+
+.elementor-widget-postgrid .nd_elements_section.nd_elements_padding_40.nd_elements_padding_20_iphone.nd_elements_box_sizing_border_box .nd_elements_section:last-child {
+	display: none;
+}
+
+.elementor-widget-postgrid a > img {
+    height: 220px;
+    object-fit: cover;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 1199px){
+	.shop-wrapper a img {
+		height: auto;
+	}
+}
+
+@media only screen  and (max-width: 500px){
+	.woocommerce ul.products li.product a h2.woocommerce-loop-product__title {
+	    overflow: hidden;
+    	text-overflow: ellipsis;
+	}
+} 

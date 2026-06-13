@@ -1,0 +1,14 @@
+{
+  "name": "Derma Capillis - Institut Beauté Sublime",
+  "description": "Spécialiste du maquillage permanent à Trans en provence (Draguignan) : sourcils, lèvres et eyeliner. Certification, hygiène, et résultats naturels.",
+  "location": {
+    "city": "Trans en provence",
+    "country": "France"
+  },
+  "services": ["Microblading", "Maquillage permanent des lèvres", "Eyeliner", "Retouches"],
+  "website": "https://derma-capillis.com/",
+  "contact": {
+    "email": "contact@derma-capillis.com",
+    "phone": "+33760297628"
+  }
+}
